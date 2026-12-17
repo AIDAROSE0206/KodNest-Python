@@ -1,1 +1,1 @@
-print ("HELLO WORLD")
+print ("day2 of python")
