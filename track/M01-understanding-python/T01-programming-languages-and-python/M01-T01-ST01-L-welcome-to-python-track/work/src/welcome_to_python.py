@@ -1,1 +1,1 @@
-print ("day2 of python")
+print ("sample")
